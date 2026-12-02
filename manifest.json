@@ -1,0 +1,21 @@
+{
+  "manifest_version": 3,
+  "name": "StepWitness Draft Recovery",
+  "version": "1.0.0",
+  "description": "Recover draft form text after a connection error or page reload.",
+  "permissions": [
+    "activeTab",
+    "scripting",
+    "storage"
+  ],
+  "optional_host_permissions": [
+    "https://*/*",
+    "http://*/*"
+  ],
+  "background": {
+    "service_worker": "worker.js"
+  },
+  "action": {
+    "default_popup": "popup.html"
+  }
+}
